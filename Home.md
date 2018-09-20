@@ -1,8 +1,11 @@
 Pengenalan Sistem Pengembangan OS dengan PC Simulator 'Bochs'
 
 Nama	: Muhammad Khotibul Umam Senoaji
+
 NIM	: L200170050
+
 Kelas	: C
+
 
 MODUL 1
 
